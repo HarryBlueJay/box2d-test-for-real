@@ -68,13 +68,16 @@ BaseCollider::BaseCollider(float _parallaxFactor, uint64_t collisionLayer, uint6
 	}
 	case tson::ObjectType::Polygon: {
 		std::vector<tson::Vector2i> points = object.getPolygons();
-		for (tson::Vector2i point : points) {
+		getConvexShape()->setPointCount(points.size());
+		for (int i = 0; i < points.size(); i++) {
+			tson::Vector2i point = points[i];
 			b2Points.push_back(
 				sf::Vector2f(
 					Casts::get().pixelsToMeters(point.x),
 					Casts::get().pixelsToMeters(point.y)
 				)
 			);
+			getConvexShape()->setPoint(i, b2Points[i]);
 		}
 		break;
 	}

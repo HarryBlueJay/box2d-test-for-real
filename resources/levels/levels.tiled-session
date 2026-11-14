@@ -4,16 +4,20 @@
         "."
     ],
     "fileStates": {
-        "level1.json": {
-            "expandedObjectLayers": [
-                3,
-                6
-            ],
+        "level0.json": {
             "scale": 1,
             "selectedLayer": 7,
             "viewCenter": {
-                "x": 64,
-                "y": -256
+                "x": 82,
+                "y": -201
+            }
+        },
+        "level1.json": {
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 583,
+                "y": 251
             }
         },
         "level1old.json": {
@@ -29,38 +33,39 @@
         },
         "level2.json": {
             "expandedObjectLayers": [
-                2,
+                6,
                 3
             ],
-            "scale": 0.5,
+            "scale": 0.75,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 160,
+                "x": 32,
                 "y": -32
             }
         },
         "level3.json": {
             "expandedObjectLayers": [
-                7
+                7,
+                3
             ],
-            "scale": 0.5,
-            "selectedLayer": 2,
+            "scale": 1,
+            "selectedLayer": 5,
             "viewCenter": {
                 "x": 16,
-                "y": 15
+                "y": 15.5
             }
         },
         "level4.json": {
             "expandedObjectLayers": [
-                2,
                 3,
-                6
+                6,
+                2
             ],
             "scale": 0.5,
             "selectedLayer": 2,
             "viewCenter": {
                 "x": 16,
-                "y": 15
+                "y": 14
             }
         },
         "testlevel.json": {
@@ -86,18 +91,19 @@
     },
     "last.objectTypesPath": "C:/Users/harry/source/repos/box2d test for real/resources/levels/propertytypes.json",
     "openFiles": [
-        "level1.json",
+        "level0.json",
         "level2.json",
         "level3.json",
-        "level4.json"
+        "level1.json"
     ],
     "project": "levels.tiled-project",
     "property.type": "float",
     "recentFiles": [
-        "level4.json",
-        "level3.json",
+        "level0.json",
         "level2.json",
+        "level3.json",
         "level1.json",
+        "level4.json",
         "testlevel.json",
         "tutorial.json",
         "level1old.json"

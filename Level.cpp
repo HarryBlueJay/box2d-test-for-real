@@ -29,12 +29,19 @@ std::vector<b2BodyId> objectIds;
 
 sf::Vector2f topLeft;
 sf::Vector2f bottomRight;
+b2Vec2 spawnLocation;
 
 sf::Vector2f Level::getTopLeft() {
 	return topLeft;
 }
 sf::Vector2f Level::getBottomRight() {
 	return bottomRight;
+}
+b2Vec2 Level::getSpawnLocation() {
+	return spawnLocation;
+}
+Object* Level::getObject(b2BodyId bodyId) {
+	return objectList[reinterpret_cast<int>(b2Body_GetUserData(bodyId))];
 }
 b2Vec2 Level::rotateByGravity(const b2Vec2& vector) {
 	if (vector == b2Vec2_zero) { return vector; }
@@ -83,6 +90,10 @@ bool Level::setupLevels() {
 		std::string line;
 		int index = 0;
 		while (std::getline(completedLevelList, line)) {
+			if (index > levelCompletions.size()) {
+				std::cout << "Extra level completions found, somehow???" << std::endl;
+				break;
+			}
 			if (index == 0) {
 				currentLevelNumber = std::stoi(line);
 			} else {
@@ -160,7 +171,10 @@ static Object* loadObject(tson::Object& object, float parallaxFactor, uint64_t l
 			levelPolygon->nextLevel = object.get<int>("nextLevel");
 			if (levelPolygon->nextLevel > 0) {
 				if (levelPolygon->nextLevel == currentLevelNumber) {
-					//spawnLocation = Casts::get().sfVector2f_to_b2Vec2((levelPolygon->getTransformable()->getPosition() / Casts::get().scaleFactor) + sf::Vector2f(96, 192));
+					spawnLocation = Casts::get().sfVector2f_to_b2Vec2(
+						(levelPolygon->getTransformable()->getPosition())
+						+ sf::Vector2f(object.getSize().x / 2, object.getSize().y) * Casts::get().scaleFactor
+					);
 				}
 				TextObject* text = new TextObject(parallaxFactor, font);
 				text->text.setString(" " + std::to_string(levelPolygon->nextLevel));
@@ -235,6 +249,7 @@ void Level::loadLevel(int levelNumber) {
 	}
 	worldId = b2CreateWorld(&worldDef);
 
+	spawnLocation = b2Vec2_zero;
 	//Level bounds
 	topLeft = sf::Vector2f(FLT_MAX, FLT_MAX);
 	bottomRight = sf::Vector2f(FLT_MIN, FLT_MIN);

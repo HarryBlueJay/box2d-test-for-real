@@ -55,6 +55,7 @@ public:
 	sf::Vector2f getCameraPosition(sf::View& view);
 
 	void update(float deltaTime) override;
+	void start() override;
 
 	void collide(Object* otherObject, b2Vec2 normal) override;
 	void touch(Object* otherObject) override;

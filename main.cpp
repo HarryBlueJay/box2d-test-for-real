@@ -16,6 +16,11 @@ const std::vector<Object*> singletonList = { &TransitionManager::get(), &Camera:
 
 int main()
 {
+    ShowWindow(window.getNativeHandle(), SW_MAXIMIZE);
+    window.setKeyRepeatEnabled(false);
+    window.setFramerateLimit(240);
+    Camera::get().draw(window);
+
     worldDef = b2DefaultWorldDef();
     worldDef.gravity = b2Vec2{ 0.0f, 40.0f };
     if (!Level::setupLevels()) {
@@ -23,11 +28,8 @@ int main()
     }
     Level::loadLevel(0);
 
-    ShowWindow(window.getNativeHandle(),SW_MAXIMIZE);
-    window.setKeyRepeatEnabled(false);
     sf::Clock clock;
     sf::Time lastTime = clock.getElapsedTime();
-    window.setFramerateLimit(240);
     while (window.isOpen()) {
         while (const std::optional event = window.pollEvent()) {
             if (event->is<sf::Event::Closed>())

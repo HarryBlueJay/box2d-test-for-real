@@ -22,7 +22,7 @@
          "name":"Collision",
          "objects":[
                 {
-                 "height":128,
+                 "height":64,
                  "id":24,
                  "name":"",
                  "opacity":1,
@@ -35,26 +35,8 @@
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":128,
+                 "width":1248,
                  "x":-32,
-                 "y":32
-                }, 
-                {
-                 "height":128,
-                 "id":188,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ff000000"
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":416,
-                 "x":1824,
                  "y":32
                 }, 
                 {
@@ -71,13 +53,13 @@
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":2272,
+                 "width":864,
                  "x":-32,
-                 "y":-736
+                 "y":-224
                 }, 
                 {
                  "height":64,
-                 "id":195,
+                 "id":202,
                  "name":"",
                  "opacity":1,
                  "properties":[
@@ -89,9 +71,9 @@
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":2272,
-                 "x":-32,
-                 "y":992
+                 "width":320,
+                 "x":896,
+                 "y":-1216
                 }, 
                 {
                  "height":128,
@@ -113,11 +95,11 @@
                  "type":"",
                  "visible":true,
                  "width":128,
-                 "x":1984,
-                 "y":-224
+                 "x":992,
+                 "y":-1120
                 }, 
                 {
-                 "height":1792,
+                 "height":320,
                  "id":109,
                  "name":"",
                  "opacity":1,
@@ -137,10 +119,33 @@
                  "visible":true,
                  "width":64,
                  "x":-96,
-                 "y":-736
+                 "y":-224
                 }, 
                 {
-                 "height":1792,
+                 "height":1056,
+                 "id":192,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff000000"
+                        }, 
+                        {
+                         "name":"isKillbrick",
+                         "type":"bool",
+                         "value":false
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":64,
+                 "x":832,
+                 "y":-1216
+                }, 
+                {
+                 "height":1312,
                  "id":143,
                  "name":"",
                  "opacity":1,
@@ -159,31 +164,8 @@
                  "type":"",
                  "visible":true,
                  "width":64,
-                 "x":2240,
-                 "y":-736
-                }, 
-                {
-                 "height":832,
-                 "id":189,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffff0000"
-                        }, 
-                        {
-                         "name":"isKillbrick",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":128,
-                 "x":-32,
-                 "y":160
+                 "x":1216,
+                 "y":-1216
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -195,7 +177,166 @@
          "draworder":"topdown",
          "id":6,
          "name":"Background",
-         "objects":[],
+         "objects":[
+                {
+                 "height":10,
+                 "id":193,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":45,
+                 "type":"",
+                 "visible":true,
+                 "width":226.27,
+                 "x":992.333333333333,
+                 "y":-308
+                }, 
+                {
+                 "height":10,
+                 "id":217,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":45,
+                 "type":"",
+                 "visible":true,
+                 "width":226.27,
+                 "x":993.666666666667,
+                 "y":-796
+                }, 
+                {
+                 "height":10,
+                 "id":199,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":-45,
+                 "type":"",
+                 "visible":true,
+                 "width":226.27,
+                 "x":960.666666666667,
+                 "y":-382
+                }, 
+                {
+                 "height":0,
+                 "id":206,
+                 "name":"",
+                 "opacity":1,
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":32,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":0
+                        }],
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":963.83,
+                 "y":-297.499666666667
+                }, 
+                {
+                 "height":0,
+                 "id":216,
+                 "name":"",
+                 "opacity":1,
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":32,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":0
+                        }],
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":965.163333333333,
+                 "y":-785.499666666667
+                }, 
+                {
+                 "height":0,
+                 "id":207,
+                 "name":"",
+                 "opacity":1,
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":32,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":-32
+                        }, 
+                        {
+                         "x":0,
+                         "y":0
+                        }],
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff7a7a7a"
+                        }],
+                 "rotation":90,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":1121.66666666667,
+                 "y":-564
+                }],
          "opacity":1,
          "parallaxx":1.001,
          "parallaxy":1.001,
@@ -208,29 +349,8 @@
          "draworder":"topdown",
          "id":7,
          "name":"Foreground",
-         "objects":[
-                {
-                 "height":83,
-                 "id":191,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "text":
-                    {
-                     "fontfamily":"Sansation",
-                     "pixelsize":64,
-                     "text":"[Space]",
-                     "wrap":true
-                    },
-                 "type":"",
-                 "visible":true,
-                 "width":231,
-                 "x":496.5,
-                 "y":-197.5
-                }],
+         "objects":[],
          "opacity":1,
-         "parallaxx":1.001,
-         "parallaxy":1.001,
          "type":"objectgroup",
          "visible":true,
          "x":0,
@@ -250,19 +370,19 @@
         {
          "draworder":"topdown",
          "id":3,
-         "name":"Objects",
+         "name":"SpawnLocation",
          "objects":[
                 {
                  "height":0,
                  "id":8,
-                 "name":"SpawnLocation",
+                 "name":"",
                  "opacity":1,
                  "point":true,
                  "rotation":0,
                  "type":"Player",
                  "visible":true,
                  "width":0,
-                 "x":160,
+                 "x":32,
                  "y":-32
                 }],
          "opacity":1,
@@ -283,7 +403,7 @@
          "y":0
         }],
  "nextlayerid":8,
- "nextobjectid":197,
+ "nextobjectid":220,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",

@@ -2,7 +2,6 @@
 #include "BasicIncludes.h"
 extern b2WorldId worldId;
 extern std::vector<b2BodyId> objectIds;
-extern std::vector<Object*> objectList;
 void Weld::start() {
 	b2WeldJointDef jointDef = b2DefaultWeldJointDef();
 	jointDef.bodyIdA = objectA->getBodyId();

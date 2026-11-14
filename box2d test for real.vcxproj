@@ -197,7 +197,6 @@
     <CopyFileToFolders Include="extlibs\bin\sfml-window-d-3.dll">
       <FileType>Document</FileType>
     </CopyFileToFolders>
-    <None Include="resources\levels\completedLevels.txt" />
     <None Include="resources\levels\level1.json">
       <FileType>Document</FileType>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">

@@ -13,23 +13,24 @@ const std::vector<b2Vec2> offsets = { {0, 1}, {-1, 0}, {1, 0} };
 
 Player::Player(tson::Object object) : BaseCollider(1.0f, PLAYER, PLAYER | LEVEL | SENSOR, object) {
 	radius = object.get<float>("radius");
-	tson::Vector2i spawnLocationPosition = object.getPosition();
-	sf::Vector2f spawnLocation = sf::Vector2f(spawnLocationPosition.x, spawnLocationPosition.y);
-	
-	Camera::get().setTarget(this);
 
 	auto _ = eyeTexture.loadFromFile("resources/eye.png");
 	eye.setTexture(&eyeTexture);
 	eye.setSize(sf::Vector2f(radius * 2, radius * 2));
 	eye.setOrigin(transform->getOrigin());
 	b2Body_SetLinearVelocity(bodyId, { 0,0 });
-	//b2Body_SetTransform(bodyId, spawnLocation, b2Body_GetRotation(bodyId));
-	move();
 	dying = false;
 	eye.setFillColor(sf::Color::Black);
 
 	gravityPath[0].color = sf::Color::Red;
 	gravityPath[1].color = sf::Color::Red;
+}
+void Player::start() {
+	if (Level::getSpawnLocation() != b2Vec2_zero) {
+		b2Body_SetTransform(bodyId, Level::getSpawnLocation() + b2Vec2{-radius, radius}, b2Body_GetRotation(bodyId));
+		move();
+	}
+	Camera::get().setTarget(this);
 }
 
 Player::~Player() {
@@ -87,8 +88,9 @@ void Player::update(float deltaTime) {
 		if (!result.hit) { continue; }
 		offset = b2Normalize(offset);
 		if (b2Dot(result.normal, offset) >= 0) { continue; }
+		Object* object = Level::getObject(result.bodyId);
+		touch(object);
 		*touching[i] = true;
-		//(int) b2Body_GetUserData(result.bodyId)
 	}
 	if (!touchingFloor) {
 		coyoteCounter -= deltaTime;

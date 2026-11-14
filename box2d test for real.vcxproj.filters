@@ -58,7 +58,6 @@
     <None Include="resources\levels\level2.json" />
     <None Include="resources\levels\level3.json" />
     <None Include="resources\levels\level4.json" />
-    <None Include="resources\levels\completedLevels.txt" />
     <None Include="resources\time lapse.ogg" />
     <None Include="resources\levels\level1.json" />
   </ItemGroup>
