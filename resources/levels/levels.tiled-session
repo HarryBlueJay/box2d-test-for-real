@@ -1,23 +1,26 @@
 {
-    "activeFile": "level1.json",
+    "activeFile": "level0.json",
     "expandedProjectPaths": [
         "."
     ],
     "fileStates": {
         "level0.json": {
-            "scale": 1,
-            "selectedLayer": 7,
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.5,
+            "selectedLayer": 5,
             "viewCenter": {
-                "x": 82,
-                "y": -201
+                "x": 84,
+                "y": 15
             }
         },
         "level1.json": {
             "scale": 1,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 583,
-                "y": 251
+                "x": 16,
+                "y": 15.5
             }
         },
         "level1old.json": {
@@ -33,20 +36,20 @@
         },
         "level2.json": {
             "expandedObjectLayers": [
-                6,
-                3
+                3,
+                6
             ],
             "scale": 0.75,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 32,
-                "y": -32
+                "x": 16,
+                "y": 15.333333333333371
             }
         },
         "level3.json": {
             "expandedObjectLayers": [
-                7,
-                3
+                3,
+                7
             ],
             "scale": 1,
             "selectedLayer": 5,
@@ -99,10 +102,10 @@
     "project": "levels.tiled-project",
     "property.type": "float",
     "recentFiles": [
-        "level0.json",
-        "level2.json",
-        "level3.json",
         "level1.json",
+        "level3.json",
+        "level2.json",
+        "level0.json",
         "level4.json",
         "testlevel.json",
         "tutorial.json",

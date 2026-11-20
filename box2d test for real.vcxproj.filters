@@ -60,6 +60,7 @@
     <None Include="resources\levels\level4.json" />
     <None Include="resources\time lapse.ogg" />
     <None Include="resources\levels\level1.json" />
+    <None Include="resources\shaders\Source.frag" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Player.h">
@@ -111,6 +112,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="CollisionGroup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ShaderManager.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

@@ -3,7 +3,12 @@
 DrawableObject::DrawableObject(sf::Transformable* _transform, float _parallaxFactor) :
 	transform(_transform),
 	parallaxFactor(_parallaxFactor),
-	texture(nullptr) {}
+	texture(nullptr) {
+	shader = new sf::Shader();
+	if (sf::Shader::isAvailable()) {
+		shader->loadFromFile("resources\\shaders\\Source.frag", sf::Shader::Type::Fragment);
+	}
+}
 DrawableObject::~DrawableObject() {
 	if (texture) {
 		delete texture;

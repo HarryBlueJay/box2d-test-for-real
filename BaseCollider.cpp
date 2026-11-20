@@ -120,6 +120,9 @@ BaseCollider::BaseCollider(float _parallaxFactor, uint64_t collisionLayer, uint6
 	if (texturePath != "") {
 		addTexture(texturePath);
 	}
+	else {
+		addTexture("resources\\whitepixel.png");
+	}
 	sf::Color polygonColor = sf::Color::Black;
 	polygonColor = sf::Color(objectColor.r, objectColor.g, objectColor.b, objectColor.a);
 	getConvexShape()->setFillColor(polygonColor);
