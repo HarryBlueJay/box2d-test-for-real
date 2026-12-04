@@ -48,6 +48,9 @@
     <ClCompile Include="BaseCollider.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="ShaderManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="resources\levels\tutorial.json" />
@@ -61,6 +64,7 @@
     <None Include="resources\time lapse.ogg" />
     <None Include="resources\levels\level1.json" />
     <None Include="resources\shaders\Source.frag" />
+    <None Include="resources\shaders\Source.vert" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Player.h">

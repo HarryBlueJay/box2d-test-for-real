@@ -158,6 +158,7 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="MovingPlatform.cpp" />
     <ClCompile Include="Player.cpp" />
+    <ClCompile Include="ShaderManager.cpp" />
     <ClCompile Include="TransitionManager.cpp" />
     <ClCompile Include="Weld.cpp" />
   </ItemGroup>
@@ -213,6 +214,7 @@
     <None Include="resources\levels\testlevel.json" />
     <None Include="resources\levels\tutorial.json" />
     <None Include="resources\shaders\Source.frag" />
+    <None Include="resources\shaders\Source.vert" />
     <None Include="resources\time lapse.ogg" />
   </ItemGroup>
   <ItemGroup>

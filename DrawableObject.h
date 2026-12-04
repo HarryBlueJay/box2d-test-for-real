@@ -8,7 +8,6 @@ protected:
 	//shapes//
 	sf::Transformable* transform;
 	sf::Texture* texture;
-	sf::Shader* shader;
 	float parallaxFactor = 1.0f;
 public:
 	DrawableObject(sf::Transformable* _transform, float _parallaxFactor);

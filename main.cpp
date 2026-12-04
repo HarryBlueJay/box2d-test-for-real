@@ -3,6 +3,7 @@
 #include "Player.h"
 #include "Level.h"
 #include "TransitionManager.h"
+#include "ShaderManager.h"
 #include "Camera.h"
 #include <math.h>
 #include <Windows.h>
@@ -12,7 +13,7 @@ b2WorldId worldId;
 sf::RenderWindow window(sf::VideoMode::getDesktopMode(), "Black World");
 
 std::vector<Object*> objectList;
-const std::vector<Object*> singletonList = { &TransitionManager::get(), &Camera::get(), &Casts::get() };
+const std::vector<Object*> singletonList = { &TransitionManager::get(), &Camera::get(), &Casts::get(), &ShaderManager::get() };
 
 int main()
 {
