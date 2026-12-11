@@ -1,5 +1,4 @@
 varying vec2 uv;
-varying vec2 spacing;
 
 void main()
 {
@@ -14,5 +13,4 @@ void main()
     
     vec2 scale = vec2(length(gl_ModelViewMatrix[0].xyz), length(gl_ModelViewMatrix[1].xyz));
     uv = gl_Vertex * scale;
-    spacing = vec2(0.4, 0.4) / scale;
 }

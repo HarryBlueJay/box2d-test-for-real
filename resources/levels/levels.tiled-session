@@ -11,8 +11,8 @@
             "scale": 0.5,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 84,
-                "y": 15
+                "x": -120,
+                "y": 18
             }
         },
         "level1.json": {
@@ -36,8 +36,8 @@
         },
         "level2.json": {
             "expandedObjectLayers": [
-                3,
-                6
+                6,
+                3
             ],
             "scale": 0.75,
             "selectedLayer": 5,
