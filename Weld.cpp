@@ -6,7 +6,8 @@ void Weld::start() {
 	b2WeldJointDef jointDef = b2DefaultWeldJointDef();
 	jointDef.bodyIdA = objectA->getBodyId();
 	jointDef.bodyIdB = objectIds[objectB];
-	jointDef.localAnchorA = b2Body_GetPosition(jointDef.bodyIdA) - b2Body_GetPosition(jointDef.bodyIdB);
+	jointDef.localAnchorA = b2Body_GetWorldCenterOfMass(jointDef.bodyIdA) - b2Body_GetWorldCenterOfMass(jointDef.bodyIdB);
+	//jointDef.localAnchorA = b2Body_GetPosition(jointDef.bodyIdA) - b2Body_GetPosition(jointDef.bodyIdB);
 	jointDef.collideConnected = false;
 
 	b2Body_SetType(jointDef.bodyIdA, b2_dynamicBody);

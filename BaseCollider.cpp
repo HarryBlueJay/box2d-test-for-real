@@ -1,6 +1,7 @@
 #include "BaseCollider.h"
 #include "Casts.h"
 #include "tileson.hpp"
+#include "ShaderManager.h"
 #include "CollisionGroup.h"
 extern b2WorldId worldId;
 
@@ -28,7 +29,8 @@ BaseCollider::BaseCollider(float _parallaxFactor, uint64_t collisionLayer, uint6
 		shapeDef.density = density;
 	}
 	shapeDef.material.restitution = object.get<float>("restitution");
-	shapeDef.material.tangentSpeed = object.get<float>("tangentSpeed");
+	tangentSpeed = object.get<float>("tangentSpeed");
+	shapeDef.material.tangentSpeed = tangentSpeed;
 	if (object.get<bool>("sensor")) {
 		shapeDef.isSensor = true;
 		shapeDef.filter.categoryBits = SENSOR;
@@ -128,6 +130,11 @@ BaseCollider::BaseCollider(float _parallaxFactor, uint64_t collisionLayer, uint6
 	getConvexShape()->setFillColor(polygonColor);
 
 	move();
+}
+void BaseCollider::draw(sf::RenderWindow& window) {
+	sf::Shader* shader = ShaderManager::get().getShader(ShaderType::Default);
+	shader->setUniform("tangentSpeed", tangentSpeed);
+	DrawableObject::draw(window);
 }
 void BaseCollider::move() {
     transform->setPosition(Casts::get().b2Vec2_to_sfVector2f(b2Body_GetPosition(bodyId)));

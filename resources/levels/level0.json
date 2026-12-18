@@ -16,17 +16,7 @@
                         {
                          "name":"color",
                          "type":"color",
-                         "value":"#00000000"
-                        }, 
-                        {
-                         "name":"pivotX",
-                         "type":"float",
-                         "value":0
-                        }, 
-                        {
-                         "name":"pivotY",
-                         "type":"float",
-                         "value":0
+                         "value":"#ffff0000"
                         }, 
                         {
                          "name":"spinSpeed",
@@ -37,8 +27,8 @@
                  "type":"",
                  "visible":true,
                  "width":32,
-                 "x":-1536,
-                 "y":82
+                 "x":-992,
+                 "y":192
                 }, 
                 {
                  "height":64,
@@ -140,29 +130,6 @@
                          "value":"#ff000000"
                         }, 
                         {
-                         "name":"tangentSpeed",
-                         "type":"float",
-                         "value":0
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":1088,
-                 "x":-480,
-                 "y":64
-                }, 
-                {
-                 "height":64,
-                 "id":289,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ff000000"
-                        }, 
-                        {
                          "name":"friction",
                          "type":"float",
                          "value":100
@@ -170,14 +137,14 @@
                         {
                          "name":"tangentSpeed",
                          "type":"float",
-                         "value":-1000
+                         "value":10
                         }],
-                 "rotation":-15,
+                 "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":628.693949600157,
-                 "x":192,
-                 "y":576
+                 "width":1088,
+                 "x":-480,
+                 "y":64
                 }, 
                 {
                  "height":64,
@@ -367,7 +334,7 @@
                  "y":-1536
                 }, 
                 {
-                 "height":1664,
+                 "height":1408,
                  "id":143,
                  "name":"",
                  "opacity":1,
@@ -401,9 +368,19 @@
                          "value":"#ff000000"
                         }, 
                         {
+                         "name":"friction",
+                         "type":"float",
+                         "value":10
+                        }, 
+                        {
                          "name":"isKillbrick",
                          "type":"bool",
                          "value":false
+                        }, 
+                        {
+                         "name":"tangentSpeed",
+                         "type":"float",
+                         "value":-20
                         }],
                  "rotation":0,
                  "type":"",
@@ -411,6 +388,39 @@
                  "width":64,
                  "x":1536,
                  "y":-1600
+                }, 
+                {
+                 "height":1888,
+                 "id":339,
+                 "name":"",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"color",
+                         "type":"color",
+                         "value":"#ff000000"
+                        }, 
+                        {
+                         "name":"friction",
+                         "type":"float",
+                         "value":10
+                        }, 
+                        {
+                         "name":"isKillbrick",
+                         "type":"bool",
+                         "value":false
+                        }, 
+                        {
+                         "name":"tangentSpeed",
+                         "type":"float",
+                         "value":20
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":64,
+                 "x":1408,
+                 "y":-1408
                 }, 
                 {
                  "height":2176,
@@ -503,8 +513,8 @@
                  "type":"",
                  "visible":true,
                  "width":256,
-                 "x":-1240,
-                 "y":-224
+                 "x":-1120,
+                 "y":384
                 },
             
                 {
@@ -544,258 +554,6 @@
                 }, 
                 {
                  "height":64,
-                 "id":288,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":320
-                }, 
-                {
-                 "height":64,
-                 "id":293,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":320
-                }, 
-                {
-                 "height":64,
-                 "id":270,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":512
-                }, 
-                {
-                 "height":64,
-                 "id":290,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":512
-                }, 
-                {
-                 "height":64,
-                 "id":276,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":128
-                }, 
-                {
-                 "height":64,
-                 "id":296,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":128
-                }, 
-                {
-                 "height":64,
-                 "id":271,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":448
-                }, 
-                {
-                 "height":64,
-                 "id":291,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":448
-                }, 
-                {
-                 "height":64,
-                 "id":277,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":64
-                }, 
-                {
-                 "height":64,
                  "id":297,
                  "name":"",
                  "opacity":1,
@@ -814,47 +572,62 @@
                          "name":"dynamic",
                          "type":"bool",
                          "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":64
-                }, 
-                {
-                 "height":64,
-                 "id":274,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
                         }, 
                         {
-                         "name":"density",
+                         "name":"friction",
                          "type":"float",
                          "value":1
                         }, 
                         {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
+                         "name":"tangentSpeed",
+                         "type":"float",
+                         "value":0
                         }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":256
+                 "width":512,
+                 "x":544,
+                 "y":416
                 }, 
                 {
-                 "height":64,
-                 "id":294,
+                 "height":0,
+                 "id":340,
                  "name":"",
                  "opacity":1,
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":32,
+                         "y":0
+                        }, 
+                        {
+                         "x":64,
+                         "y":32
+                        }, 
+                        {
+                         "x":64,
+                         "y":64
+                        }, 
+                        {
+                         "x":32,
+                         "y":96
+                        }, 
+                        {
+                         "x":0,
+                         "y":96
+                        }, 
+                        {
+                         "x":-32,
+                         "y":64
+                        }, 
+                        {
+                         "x":-32,
+                         "y":32
+                        }],
                  "properties":[
                         {
                          "name":"color",
@@ -864,25 +637,63 @@
                         {
                          "name":"density",
                          "type":"float",
-                         "value":1
+                         "value":0.1
                         }, 
                         {
                          "name":"dynamic",
                          "type":"bool",
                          "value":true
+                        }, 
+                        {
+                         "name":"tangentSpeed",
+                         "type":"float",
+                         "value":5
                         }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":256
+                 "width":0,
+                 "x":672,
+                 "y":480
                 }, 
                 {
-                 "height":64,
-                 "id":272,
+                 "height":0,
+                 "id":341,
                  "name":"",
                  "opacity":1,
+                 "polygon":[
+                        {
+                         "x":0,
+                         "y":0
+                        }, 
+                        {
+                         "x":32,
+                         "y":0
+                        }, 
+                        {
+                         "x":64,
+                         "y":32
+                        }, 
+                        {
+                         "x":64,
+                         "y":64
+                        }, 
+                        {
+                         "x":32,
+                         "y":96
+                        }, 
+                        {
+                         "x":0,
+                         "y":96
+                        }, 
+                        {
+                         "x":-32,
+                         "y":64
+                        }, 
+                        {
+                         "x":-32,
+                         "y":32
+                        }],
                  "properties":[
                         {
                          "name":"color",
@@ -892,665 +703,24 @@
                         {
                          "name":"density",
                          "type":"float",
-                         "value":0.25
+                         "value":0.1
                         }, 
                         {
                          "name":"dynamic",
                          "type":"bool",
                          "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":384
-                }, 
-                {
-                 "height":64,
-                 "id":292,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
                         }, 
                         {
-                         "name":"density",
+                         "name":"tangentSpeed",
                          "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
+                         "value":5
                         }],
                  "rotation":0,
                  "type":"",
                  "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":384
-                },
-            
-                {
-                 "height":64,
-                 "id":278,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":0
-                }, 
-                {
-                 "height":64,
-                 "id":298,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":0
-                }, 
-                {
-                 "height":64,
-                 "id":275,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":192
-                }, 
-                {
-                 "height":64,
-                 "id":295,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":192
-                }, 
-                {
-                 "height":64,
-                 "id":319,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-256
-                }, 
-                {
-                 "height":64,
-                 "id":320,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-256
-                }, 
-                {
-                 "height":64,
-                 "id":321,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-64
-                }, 
-                {
-                 "height":64,
-                 "id":322,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-64
-                }, 
-                {
-                 "height":64,
-                 "id":323,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-448
-                }, 
-                {
-                 "height":64,
-                 "id":324,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-448
-                }, 
-                {
-                 "height":64,
-                 "id":325,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-128
-                }, 
-                {
-                 "height":64,
-                 "id":326,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-128
-                }, 
-                {
-                 "height":64,
-                 "id":327,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-512
-                }, 
-                {
-                 "height":64,
-                 "id":328,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-512
-                }, 
-                {
-                 "height":64,
-                 "id":329,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-320
-                }, 
-                {
-                 "height":64,
-                 "id":330,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":1
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-320
-                },
-            
-                {
-                 "height":64,
-                 "id":331,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-192
-                }, 
-                {
-                 "height":64,
-                 "id":332,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-192
-                }, 
-                {
-                 "height":64,
-                 "id":333,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-576
-                }, 
-                {
-                 "height":64,
-                 "id":334,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-576
-                }, 
-                {
-                 "height":64,
-                 "id":335,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1216,
-                 "y":-384
-                }, 
-                {
-                 "height":64,
-                 "id":336,
-                 "name":"",
-                 "opacity":1,
-                 "properties":[
-                        {
-                         "name":"color",
-                         "type":"color",
-                         "value":"#ffaa5500"
-                        }, 
-                        {
-                         "name":"density",
-                         "type":"float",
-                         "value":0.25
-                        }, 
-                        {
-                         "name":"dynamic",
-                         "type":"bool",
-                         "value":true
-                        }],
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":64,
-                 "x":1152,
-                 "y":-384
+                 "width":0,
+                 "x":896,
+                 "y":480
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -1584,8 +754,8 @@
                  "type":"Player",
                  "visible":true,
                  "width":0,
-                 "x":64,
-                 "y":-256
+                 "x":-384,
+                 "y":0
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -1757,7 +927,7 @@
          "y":0
         }],
  "nextlayerid":15,
- "nextobjectid":338,
+ "nextobjectid":346,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",

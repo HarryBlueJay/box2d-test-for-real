@@ -1,5 +1,6 @@
 uniform sampler2D texture;
 uniform float time;
+uniform float tangentSpeed;
 varying vec2 uv;
 
 float gt(float x, float y) {
@@ -15,10 +16,14 @@ void main()
     gl_FragColor = gl_Color * pixel;
     vec2 maxSize = uv / texUV;
     texUV -= 0.5;
-    float left = (time * gt(0.1, uv.x));
-    float right = (time * gt(uv.x, maxSize.x - 0.1));
-    gl_FragColor.xyz += round(mod(uv.y + left - right, 1.0)) * gt(left + right, 0);
-    float top = (time * gt(0.1, uv.y));
-    float bottom = (time * gt(uv.y, maxSize.y - 0.1));
-    gl_FragColor.xyz += round(mod(uv.x + bottom - top, 1.0)) * gt(top + bottom, 0);
+    float speed = tangentSpeed * time;
+    float offset = 0.1;
+    offset *= 1;//gt(abs(tangentSpeed), 0);
+
+    float left = (speed * gt(offset, uv.x));
+    float right = (speed * gt(uv.x, maxSize.x - offset));
+    gl_FragColor.xyz += round(mod((uv.y + right - left) / 2, 1.0)) * gt(abs(left + right), 0);
+    float top = (speed * gt(offset, uv.y));
+    float bottom = (speed * gt(uv.y, maxSize.y - offset));
+    gl_FragColor.xyz += round(mod((uv.x + top - bottom) / 2, 1.0)) * gt(abs(top + bottom), 0);
 }
